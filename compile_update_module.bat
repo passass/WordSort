@@ -1,0 +1,1 @@
+py "C:\Users\misha\AppData\Local\Programs\Python\Python313\Lib\site-packages\PyInstaller" --icon="logo.ico" --windowed --onefile --add-data "logo.ico;." main.py
